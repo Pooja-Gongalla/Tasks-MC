@@ -1,0 +1,32 @@
+.outer {
+
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+
+}
+
+.inner {
+  /* width: 50%;  we need to make the width dynamic */
+  background-color: green;
+  color: white;
+  text-align: right;
+  transition: 0.5s ease-in;
+
+  /* (by using this it will easy in to the right) */
+}
+
+/*
+transition	Enables the animation when a property changes.
+0.5s	Duration of the transition → 0.5 seconds (i.e., half a second).
+ease-in	Timing function → starts slow and then speeds up (accelerates).
+*/
+
+.otp-inp {
+  height: 50px;
+  width: 50px;
+  font-size: 40px;
+  text-align: center;
+  margin: 5px;
+}

@@ -13,6 +13,9 @@ import Testpage from './Components/Testpage';
 import Stopwatch from './Components/Stopwatch';
 import ProgressBar from './Components/ProgressBar';
 import OtpValidate from './Components/OtpValidate';
+import ChipsInput from './Components/Chipsinput';
+import Acronium from './Components/Acronium';
+import Filternames from "./Components/Filternames";
 // import Stopwatch from './Components/Stopwatch';
 const App = () => {
   useEffect(() => {
@@ -34,10 +37,10 @@ const App = () => {
       {/* <Acronium/>  */}
       {/* <Dragdrop/> 
      <Dropdown/>   */}
-      {/* <TabSwitch/>
-      <Pagination/> */}
-      {/* <Testpage/>
-      <Stopwatch/> */}
+      {/* <TabSwitch/> */}
+      {/* <Pagination/>  */}
+      {/* <Testpage/>}
+    
       
       
       {/* below code for progress bar*/ }
@@ -56,9 +59,13 @@ What is best practice?	Use a unique key for each element when mapping
        
 
 
-       <OtpValidate/>
+       {/* <OtpValidate/>
+         <Stopwatch/>  */}
 
+       {/* <ChipsInput/> */}
 
+       {/* <Acronium/> */}
+       <Filternames/>
 
    </div>
 

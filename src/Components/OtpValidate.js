@@ -1,8 +1,10 @@
 import React, { useState } from "react";
 import { useEffect } from "react";
 import { useRef } from "react";
-const OtpValidate = () => {
-    const OTP_DIGITS_COUNT = 5; //if i change to 3 or 4 or 6 it should work
+
+
+const OtpValidate=()=>{
+ const OTP_DIGITS_COUNT = 5; //if i change to 3 or 4 or 6 it should work
     const [inputArr, setinputArr] = useState(new Array(OTP_DIGITS_COUNT).fill("")); //here by using the array im creating the empty array 
     const refArr=useRef([]); //refArr varible store the reference of the input box
     //as soon as load the page it should point out to the first index
@@ -55,5 +57,5 @@ const OtpValidate = () => {
             ) )}
         </div>
     );
-};
+}
 export default OtpValidate;

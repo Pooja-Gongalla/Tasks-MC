@@ -197,3 +197,46 @@ copiedItems = ["Banana", "Orange", "Apple"];
 */
 
 
+0
+
+
+/*Step-by-step explanation:
+
+const copiedItems = [...items];
+
+Makes a shallow copy of the current items array.
+
+This is important because directly modifying state (items) in React is not allowed.
+
+const dragItem = copiedItems[dragIndex];
+
+dragIndex is the position of the item you are dragging (saved during onDragStart).
+
+This line grabs the actual dragged item so we can move it.
+
+copiedItems.splice(dragIndex, 1);
+
+splice(start, deleteCount) removes elements from an array.
+
+Here, it removes the dragged item from its original position.
+
+Now the array is shorter by 1 element.
+
+copiedItems.splice(index, 0, dragItem);
+
+Again using splice, but this time:
+
+index = where you dropped the item.
+
+0 = don’t delete anything, just insert.
+
+dragItem = the element we saved earlier.
+
+This re-inserts the dragged item into its new position.
+
+setItems(copiedItems);
+
+Updates the state (items) with the new order.
+
+React will re-render the UI, and the dragged item appears in its new place.
+*/

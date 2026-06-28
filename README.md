@@ -1,3 +1,23 @@
+/*
+1)Acronuim
+2) Cardadd
+3)chipsinput
+4)Data Usage
+5)Dragdrop
+6)dropdown
+7)filternames
+8)fullDate
+9)OTP validate
+10)Pagination
+11)progressBar
+12)sortsalary
+13)stopwatch
+14)tabswitch
+15)Todolist
+16)Toggle
+17)Test page(pagination)
+*/
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

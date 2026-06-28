@@ -61,3 +61,33 @@ const Pagination = () => {
 };
 
 export default Pagination;
+
+
+/*.map((_, index) => (...))
+Iterates through each element of that new array.
+
+We ignore the value (_) and use only index.
+
+index starts from 0.*/
+
+
+
+/*1. Array.from({ length: totalPages })
+
+Array.from() is a JavaScript method to create an array from something that looks like an array (like an object with length).
+
+Example:
+
+Array.from({ length: 5 })
+
+
+gives:
+
+[undefined, undefined, undefined, undefined, undefined]
+*/
+
+/*(_, index) => (...)
+They used _ instead of a variable name like element because the actual element value isn’t needed (it’s always undefined from Array.from({ length: totalPages })).
+
+_ is a common convention in programming that means "I don’t care about this value."
+*/   

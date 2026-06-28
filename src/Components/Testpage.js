@@ -20,6 +20,11 @@ const Testpage = () => {
     }
   };
 
+  /*This ensures the page number is valid (between 1 and totalPages).
+
+If valid, it updates the state using setCurrentPage(pageNum).
+*/
+
   return (
     <div>
       <ul>
@@ -44,7 +49,7 @@ const Testpage = () => {
             {index + 1}
           </button>
         ))} 
-
+ 
         <button onClick={() => gotoPage(currentPage + 1)} disabled={currentPage === totalPages}>
           Next
         </button>
@@ -55,6 +60,11 @@ const Testpage = () => {
 
 export default Testpage;
 
+/*
+This ensures the page number is valid (between 1 and totalPages).
+
+If valid, it updates the state using setCurrentPage(pageNum).
+*/
 /*
 Array.from({ length: totalPages })
 Creates a new array with totalPages number of empty elements.
